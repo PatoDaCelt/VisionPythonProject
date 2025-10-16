@@ -1,0 +1,4 @@
+visualprojectvenv/
+__pycache__/
+*.pyc
+.vscode/
